@@ -1,17 +1,17 @@
 {
-  "version": "0.0.1",
+  "version": "0.0.2",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/GODPLAY-LLC/desktop-releases/releases/download/stg-v0.0.1/Godplay-Staging-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRWRwQjQ3UEpPR3JBVnlqTi9iSVNRNHNsWkZvWm5iV3ZTMWpTbU5NVWdVTkVtNHgrenF3b0hzai9zcjdBa29uQUpkQktVZC90ZGFOeUZ4aTB3RUZkd1VUNTFVVlFocVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkyNzgzCWZpbGU6R29kcGxheS1TdGFnaW5nLVNldHVwLmV4ZQl2ZXJzaW9uOjAuMC4xCjZmcklNZW9DeUJtQWVMZngzOXBaN09GOFJubS9rQ21WMTR0YlZzeGdoVUsrSzliY0NzQ1VnTEJvazlxeXE3SjlKNGNLckprVXVqVkpZMk5rWUR4MUJBPT0K"
+      "url": "https://github.com/GODPLAY-LLC/desktop-releases/releases/download/stg-v0.0.2/Godplay-Staging-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRWRwQjQ3UEpPR2xEVVVmaDZCM2p5bWtTWUJBMWZlZUhlWERUdE94V0ZhenJkZmZyTFV3ckxXWS9pZXVkWEdNRUN6Tjhvbm9OUE1BcGR2UXBlS3Z5cjVFbzVNc0RXSXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk4NTkzCWZpbGU6R29kcGxheS1TdGFnaW5nLVNldHVwLmV4ZQl2ZXJzaW9uOjAuMC4yCjY4TnJlc3NwZWVLKzZBdFhITTRveFdxUVVXeFNVZGRrRzhvNWJXdy9tdXowdUZrRm1IbFZjcUUrUnIwdStNTitVUmFxMHEwSjdNaUhESmFBQlYwcUJ3PT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/GODPLAY-LLC/desktop-releases/releases/download/stg-v0.0.1/Godplay-Staging.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRWRwQjQ3UEpPR21RQ1JkdFVYaG1uTGpvWkxEUHRUNzZnVUdMNzh3SElsd0VQMEV1dEZuQzZoQU9TbDN3Uk1qMDhUcEtkdTh6WXlYL3NNQTFkSE9FRHIxMFJOODNONndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkyODUxCWZpbGU6R29kcGxheS1TdGFnaW5nLmFwcC50YXIuZ3oJdmVyc2lvbjowLjAuMQpJRm9iRGZoNEhORitiUkY5UWhET3Y4blJ6K1hiaUxYeWdESGhnRkNQY25aSmFXalZ1YlZUdXFlVUVGYzFYVXVzQWloK01yS3owaEdQZ0xiemxpNTRBQT09Cg=="
+      "url": "https://github.com/GODPLAY-LLC/desktop-releases/releases/download/stg-v0.0.2/Godplay-Staging.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRWRwQjQ3UEpPR2plTTBoR3pvYzQrQkI2a1l4RitpeE9IdklJS3VtMEs1MUxZVlhvZjZFRnh2TzdLL0tXUTV4cExCM2ZOMFZtRmtrbWV6RzNxNnZrWUtPT1NOZjJZUHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk5Mjk2CWZpbGU6R29kcGxheS1TdGFnaW5nLmFwcC50YXIuZ3oJdmVyc2lvbjowLjAuMgo3OCs2MFFMcHFSek9ZeFp3dmo0QWpJM0FTU3lkeWJIUG9TT2JHNE5rSGRBbkpmSU1rbjZMVHZHQ3gxTWRuNnJHWUM0MksydzdpdGNFNldCL1BwTWpEZz09Cg=="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/GODPLAY-LLC/desktop-releases/releases/download/stg-v0.0.1/Godplay-Staging.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRWRwQjQ3UEpPR21RQ1JkdFVYaG1uTGpvWkxEUHRUNzZnVUdMNzh3SElsd0VQMEV1dEZuQzZoQU9TbDN3Uk1qMDhUcEtkdTh6WXlYL3NNQTFkSE9FRHIxMFJOODNONndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkyODUxCWZpbGU6R29kcGxheS1TdGFnaW5nLmFwcC50YXIuZ3oJdmVyc2lvbjowLjAuMQpJRm9iRGZoNEhORitiUkY5UWhET3Y4blJ6K1hiaUxYeWdESGhnRkNQY25aSmFXalZ1YlZUdXFlVUVGYzFYVXVzQWloK01yS3owaEdQZ0xiemxpNTRBQT09Cg=="
+      "url": "https://github.com/GODPLAY-LLC/desktop-releases/releases/download/stg-v0.0.2/Godplay-Staging.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRWRwQjQ3UEpPR2plTTBoR3pvYzQrQkI2a1l4RitpeE9IdklJS3VtMEs1MUxZVlhvZjZFRnh2TzdLL0tXUTV4cExCM2ZOMFZtRmtrbWV6RzNxNnZrWUtPT1NOZjJZUHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk5Mjk2CWZpbGU6R29kcGxheS1TdGFnaW5nLmFwcC50YXIuZ3oJdmVyc2lvbjowLjAuMgo3OCs2MFFMcHFSek9ZeFp3dmo0QWpJM0FTU3lkeWJIUG9TT2JHNE5rSGRBbkpmSU1rbjZMVHZHQ3gxTWRuNnJHWUM0MksydzdpdGNFNldCL1BwTWpEZz09Cg=="
     }
   }
 }
