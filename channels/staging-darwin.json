@@ -1,13 +1,13 @@
 {
-  "version": "0.0.4",
+  "version": "0.0.7",
   "platforms": {
     "darwin-x86_64": {
-      "url": "https://github.com/GODPLAY-LLC/desktop-releases/releases/download/stg-v0.0.4/Godplay-Staging.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRWRwQjQ3UEpPR2l5TXE3eG1ya2l3NmExUW91WTRuV3IzN28zbGd5T010OXQxRWtkeTJJZFRzb0N5VHBDc1IvblpKR2NXM01aTVh3UDJvb2lmV1dZWlFHMk1SZXdLWEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDgxNTkzCWZpbGU6R29kcGxheS1TdGFnaW5nLmFwcC50YXIuZ3oJdmVyc2lvbjowLjAuNAowbTB0bE9oV0tZcUpTUVUyQzZ6SlV1bExzOGF3b2RTYzc1WVlpL3JUZzBKM0tNRlJETTRkWGlPM29aWm1CSUpMM0xESGdFbEFSdURsQzJZUnQ4Sm5EUT09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRWRwQjQ3UEpPR3I5WUl1Z3ZWWm1iZWRXQUxHdnBJZXduZEhuZHNtS2JLRi9OZy91bk4vZ2lwRGFVWExZeVFNREpJQysvYXJiZ0hPcDRHVHR5dCtFZ2JOVU42Y0NzR1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODUwMDIwCWZpbGU6R29kcGxheS1TdGFnaW5nLmFwcC50YXIuZ3oJdmVyc2lvbjowLjAuNwo1NEpLZm1PQVFDV1VYNjJHZWV1RS9oWHl3NkpxdnF1amhrWnNidHdwNlFJMjgvMVM5YkhWaUdBa0NnTjJzRjlSUlQyWGJKWG94NVVoMWwyR0JwaDNEZz09Cg==",
+      "url": "https://github.com/GODPLAY-LLC/desktop-releases/releases/download/stg-v0.0.7-macos/Godplay-Staging.app.tar.gz"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/GODPLAY-LLC/desktop-releases/releases/download/stg-v0.0.4/Godplay-Staging.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRWRwQjQ3UEpPR2l5TXE3eG1ya2l3NmExUW91WTRuV3IzN28zbGd5T010OXQxRWtkeTJJZFRzb0N5VHBDc1IvblpKR2NXM01aTVh3UDJvb2lmV1dZWlFHMk1SZXdLWEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDgxNTkzCWZpbGU6R29kcGxheS1TdGFnaW5nLmFwcC50YXIuZ3oJdmVyc2lvbjowLjAuNAowbTB0bE9oV0tZcUpTUVUyQzZ6SlV1bExzOGF3b2RTYzc1WVlpL3JUZzBKM0tNRlJETTRkWGlPM29aWm1CSUpMM0xESGdFbEFSdURsQzJZUnQ4Sm5EUT09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRWRwQjQ3UEpPR3I5WUl1Z3ZWWm1iZWRXQUxHdnBJZXduZEhuZHNtS2JLRi9OZy91bk4vZ2lwRGFVWExZeVFNREpJQysvYXJiZ0hPcDRHVHR5dCtFZ2JOVU42Y0NzR1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODUwMDIwCWZpbGU6R29kcGxheS1TdGFnaW5nLmFwcC50YXIuZ3oJdmVyc2lvbjowLjAuNwo1NEpLZm1PQVFDV1VYNjJHZWV1RS9oWHl3NkpxdnF1amhrWnNidHdwNlFJMjgvMVM5YkhWaUdBa0NnTjJzRjlSUlQyWGJKWG94NVVoMWwyR0JwaDNEZz09Cg==",
+      "url": "https://github.com/GODPLAY-LLC/desktop-releases/releases/download/stg-v0.0.7-macos/Godplay-Staging.app.tar.gz"
     }
   }
 }
